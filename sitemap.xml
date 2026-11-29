@@ -2,130 +2,142 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mcnanton.github.io/cv.html</loc>
-    <lastmod>2026-11-29T12:55:38.335Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.675Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/Claude outputs/index_corta.html</loc>
+    <lastmod>2026-11-29T22:28:23.662Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/latinr-2025-quarto-gha-workshop/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.451Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.761Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/rladies-r-en-red/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.460Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.767Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/open-science-universidad-andes/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.455Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.763Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/khipu-2025-open-science-poster/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.430Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.746Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/shiny-bookclub-2025/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.470Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.773Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/latinr-2023-translaton/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.447Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/latinr-2022-deteccion-embarazos/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.441Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/jis-2024-datasets-ia/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.424Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/jis-2020-workshop/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.423Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/women-bioinformatics-2020/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.473Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/rladies-na-pasa-nada/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.459Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts.html</loc>
-    <lastmod>2026-11-29T12:55:38.362Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2026-03-17-sala-ai/2026-03-17-sala-2026.html</loc>
-    <lastmod>2026-11-29T12:55:38.381Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2024-01-06-posit-conf-2023/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.377Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2023-08-14-khipu-2023/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.368Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2023-10-20-latinr-tidymodels/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.371Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2025-01-24-gender-biases-plos-one/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.378Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2026-03-04-arecibo-training/2026-03-04-arecibo-training.html</loc>
-    <lastmod>2026-11-29T12:55:38.378Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/posts/2023-06-27-c-book-club/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.364Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.362Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/gasp-2025-pregnancy-algorithm-poster/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.412Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/RSLA-2026_research_infrastructure/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.385Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/useR-2025-health-data-management/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.470Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcnanton.github.io/talks/rladies-como-empezaR/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.457Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.758Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/latinr-2024-recupero-gastos/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.448Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/rladies-como-empezaR/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.765Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/useR-2025-health-data-management/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.774Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/RSLA-2026_research_infrastructure/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.713Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/gasp-2025-pregnancy-algorithm-poster/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.734Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.694Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2023-06-27-c-book-club/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.696Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2026-03-04-arecibo-training/2026-03-04-arecibo-training.html</loc>
+    <lastmod>2026-11-29T22:28:23.708Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2025-01-24-gender-biases-plos-one/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.708Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2023-10-20-latinr-tidymodels/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.701Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2023-08-14-khipu-2023/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.699Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2024-01-06-posit-conf-2023/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.707Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts/2026-03-17-sala-ai/2026-03-17-sala-2026.html</loc>
+    <lastmod>2026-11-29T22:28:23.709Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/posts.html</loc>
+    <lastmod>2026-11-29T22:28:23.694Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/rladies-na-pasa-nada/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.766Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/women-bioinformatics-2020/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.775Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/jis-2020-workshop/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.741Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/jis-2024-datasets-ia/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.743Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/latinr-2022-deteccion-embarazos/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.753Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/talks/ciii-2026-anonymization/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.727Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/sala-ai-2026-anonymization/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.468Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.772Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/foss4g-covid-2021/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.403Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.728Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/alta-ca-2024/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.401Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.723Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/UCA-2026-ai_vibe_coding/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.390Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.716Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks/rladies-datos-textuales/index.html</loc>
-    <lastmod>2026-11-29T12:55:38.457Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.765Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcnanton.github.io/Claude outputs/index.html</loc>
+    <lastmod>2026-11-29T22:28:23.661Z</lastmod>
   </url>
   <url>
     <loc>https://mcnanton.github.io/talks.html</loc>
-    <lastmod>2026-11-29T12:55:38.385Z</lastmod>
+    <lastmod>2026-11-29T22:28:23.713Z</lastmod>
   </url>
 </urlset>
