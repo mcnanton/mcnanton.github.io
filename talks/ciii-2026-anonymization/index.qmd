@@ -1,0 +1,22 @@
+---
+authors: [María Nanton]
+date: "2026-10-19"
+title: "De-identifying Free-Text Clinical Notes in Rioplatense Spanish in a Resource-Constrained Setting (Congress of Informatics, Innovation and Research, Hospital Italiano 2026)"
+image: images/caratula.png
+---
+
+Together with Alejandro Domazet and Sabrina Laura López, I gave the talk *"An experience de-identifying free-text health consultation notes in Rioplatense Spanish in a resource-constrained setting"* (*"Experiencia de anonimización de texto libre de consultas de salud en español rioplatense en entorno de recursos limitados"*) at the **Congress of Informatics, Innovation and Research** (Congreso de Informática, Innovación e Investigación) of the Hospital Italiano de Buenos Aires.
+
+The talk was a follow-up to the [poster we presented at SALA 2026](https://mcnanton.github.io/talks/sala-ai-2026-anonymization/) on the project we are developing at the Gerencia Operativa de Gestión de Información y Estadísticas de Salud, Ministerio de Salud, Ciudad Autónoma de Buenos Aires: a model to detect and mask personal identifiers in the free-text progress notes of the City's public health system, so they can be used for secondary purposes.
+
+![](images/problema.png){fig-align="center"}
+
+We presented why this is a hard NER problem in clinical Rioplatense Spanish, and what it means to solve it on CPU-only infrastructure. We then walked through how we annotated 5,000 progress notes, how we went from five candidate models to two, and how we combine them with rules adapted to local identifiers, plus a dictionary-based component (spaCy's EntityRuler) that is still being implemented.
+
+![](images/ensamble.png){fig-align="center"}
+
+We also shared where the project stood as of September, the errors we still see, and the lessons we took from annotation, modeling and infrastructure. We closed with what a project like this requires: an interdisciplinary team, protected time, specific technical skills, and hardware and software to train and deploy on real data.
+
+The technical team also includes Max Wolf, Milagro Teruel and Ignacio Gamez, and the wider de-identification team includes Cecilia Palermo, Sofía Anastasía, [Juliana Reves Szemere](https://ar.linkedin.com/in/juliana-reves-szemere-67aa9621b), Ariana Bardauil and Camila Ebensrtejin.
+
+-   Link to the [slides](https://mcnanton.github.io/CIII_charla_anonimizacion_2026) (in Spanish)
