@@ -2,7 +2,7 @@
 authors: [María Nanton]
 date: "2026-09-07"
 title: "Challenges in Implementing Secure Software Environments for Research with Large-Scale Public-Sector Data (RSLA 2026)"
-image: biomed2026.png
+image: images/rd1.jpg
 ---
 
 I gave this talk at the **Research Software Latinoamérica (RSLA26)** conference, together with Agustina Villarejo, Lautaro Ghezan, Cecilia Palermo and Sofía Anastasía..

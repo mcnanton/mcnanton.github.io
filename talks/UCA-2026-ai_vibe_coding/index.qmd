@@ -2,7 +2,7 @@
 authors: [María Nanton]
 date: "2026-09-07"
 title: "Vibe Coding and Generative AI: Autonomy, Sensitive Data, and Sustainability in Research Settings (BIOMED UCA 2026)"
-image: biomed2026.png
+image: images/caratula.png
 ---
 
 I gave a talk at the Scientific Seminar of the Instituto de Ciencias Biomédicas (BIOMED) at the Universidad Católica Argentina (UCA): *"Vibe coding e IA generativa: autonomía, datos sensibles y sostenibilidad en entornos de investigación"*. The session was hybrid, held in BIOMED's seminar room on the Papa Francisco campus and online.
